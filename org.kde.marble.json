@@ -30,8 +30,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/marble-26.08.3.tar.xz",
-                    "sha256": "b7a1b52c5f1e429aa07230d547c863e150d4c48672cf5a92f9b7eeaac57182ca",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/marble-26.12.0.tar.xz",
+                    "sha256": "0bf1b6289442e083b44b6b1bf425641d0891653153f658249ee651f4940bb466",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
